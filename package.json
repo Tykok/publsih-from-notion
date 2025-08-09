@@ -1,0 +1,21 @@
+{
+  "name": "publish-from-notion",
+  "version": "1.0.0",
+  "description": "Simple script to publish articles from Notion to dev.to.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.3.0",
+    "dotenv": "^17.2.1",
+    "notion-to-md": "^4.0.0-alpha.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1"
+  },
+  "engines": {
+    "node": "=18"
+  },
+  "private": true
+}
